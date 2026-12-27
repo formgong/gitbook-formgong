@@ -1,7 +1,7 @@
 name: formgong
 title: Formgong
 organization: WpkEBMFDtHZvPy22V9i4
-visibility: public
+visibility: unlisted
 description: Add a contact form to your docs. Messages reach you by email, Telegram, Slack or Sheets.
 summary: |
     # Overview
