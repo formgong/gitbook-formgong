@@ -1,0 +1,7 @@
+{
+    "extends": "@gitbook/tsconfig/integration.json",
+    "compilerOptions": {
+        "types": ["@cloudflare/workers-types", "bun"]
+    },
+    "include": ["src", "tests"]
+}

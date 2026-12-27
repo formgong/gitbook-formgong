@@ -1,0 +1,56 @@
+name: formgong
+title: Formgong
+organization: REPLACE_WITH_ORG_ID
+visibility: public
+description: Add a contact or feedback form to your GitBook pages. Each message goes to your email, Telegram, Slack or Google Sheets through Formgong.
+summary: |
+    # Overview
+    Formgong is a form backend. With this integration you drop a Formgong form block into any page of your published GitBook docs, and readers can send you a message without leaving the page. Each submission is stored in your Formgong dashboard and sent where you choose: email, Telegram, Slack, Discord, Google Sheets or a webhook. Spam is filtered before anything reaches you.
+
+    # Configure
+    1. Create a free account at formgong.com and add a form. Copy its access key from the install step.
+    2. Install the integration on a space, paste the access key, and choose which fields to show: name, email and message.
+    3. In the editor, insert the **Formgong** block where the form should appear.
+
+    The block sends only the fields the reader fills in. Nothing else about the reader is sent.
+icon: ./assets/formgong-icon.png
+externalLinks:
+    - label: Formgong
+      url: https://formgong.com/
+    - label: Documentation
+      url: https://formgong.com/en/docs/
+categories:
+    - marketing
+script: src/index.tsx
+scopes:
+    - space:content:read
+blocks:
+    - id: formgong
+      title: Formgong form
+      description: A contact or feedback form that sends messages to your Formgong account
+configurations:
+    space:
+        properties:
+            access_key:
+                type: string
+                title: Form access key
+                description: The access key of your Formgong form. Find it in the Formgong dashboard in your form's install step.
+            name:
+                type: boolean
+                title: Name
+                description: Show a name field
+                default: true
+            email:
+                type: boolean
+                title: Email
+                description: Show an email field
+                default: true
+            message:
+                type: boolean
+                title: Message
+                description: Show a message field
+                default: true
+        required:
+            - access_key
+secrets: {}
+target: space
