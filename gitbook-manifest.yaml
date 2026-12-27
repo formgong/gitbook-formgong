@@ -2,7 +2,7 @@ name: formgong
 title: Formgong
 organization: WpkEBMFDtHZvPy22V9i4
 visibility: public
-description: Add a contact or feedback form to your GitBook pages. Each message goes to your email, Telegram, Slack or Google Sheets through Formgong.
+description: Add a contact form to your docs. Messages reach you by email, Telegram, Slack or Sheets.
 summary: |
     # Overview
     Formgong is a form backend. With this integration you drop a Formgong form block into any page of your published GitBook docs, and readers can send you a message without leaving the page. Each submission is stored in your Formgong dashboard and sent where you choose: email, Telegram, Slack, Discord, Google Sheets or a webhook. Spam is filtered before anything reaches you.
