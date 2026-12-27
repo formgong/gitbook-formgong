@@ -10,10 +10,12 @@ summary: |
     # Configure
     1. Create a free account at formgong.com and add a form. Copy its access key from the install step.
     2. Install the integration on a space, paste the access key, and choose which fields to show: name, email and message.
-    3. In the editor, insert the **Formgong** block where the form should appear.
+    3. In the editor, insert the **Formgong form** block where the form should appear.
 
     The block sends only the fields the reader fills in. Nothing else about the reader is sent.
 icon: ./assets/formgong-icon.png
+previewImages:
+    - ./assets/formgong-preview.png
 externalLinks:
     - label: Formgong
       url: https://formgong.com/
